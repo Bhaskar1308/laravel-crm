@@ -1,0 +1,25 @@
+{
+    "name": "krayin/laravel-task-management",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Krayin Developer",
+            "email": "developer@krayin.com"
+        }
+    ],
+    "require": {
+        "krayin/laravel-core": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Webkul\\TaskManagement\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {}
+        }
+    },
+    "minimum-stability": "dev"
+}
